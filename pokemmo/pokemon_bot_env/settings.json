@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "./pokemon_bot_env/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.extraPaths": ["./pokemon_bot_env/Lib/site-packages"],
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true,
+        "pokemon_bot_env": true
+    }
+}
